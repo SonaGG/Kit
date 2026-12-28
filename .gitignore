@@ -1,0 +1,11 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+out/
+*.iml
+*.ipr
+*.iws
+*.log
+.DS_Store
+Thumbs.db
